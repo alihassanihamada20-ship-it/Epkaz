@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<title>EPKAZ École Privée</title>
+
+<style>
+
+/* --- General --- */
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+header{
+    background:#0b5ed7;
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:36px;
+}
+
+header p{
+    margin:5px 0 0 0;
+    font-size:18px;
+}
+
+/* --- Navigation --- */
+nav{
+    background:#222;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#0b5ed7;
+}
+
+/* --- Sections --- */
+section{
+    padding:40px 20px;
+    background:white;
+    margin:20px auto;
+    border-radius:8px;
+    max-width:1000px;
+}
+
+section h2{
+    color:#0b5ed7;
+    margin-top:0;
+}
+
+ul{
+    list-style-type:none;
+    padding-left:0;
+}
+
+ul li{
+    padding:6px 0;
+}
+
+/* --- Images --- */
+img{
+    width:300px;
+    margin:10px;
+    border-radius:8px;
+}
+
+/* --- Buttons --- */
+button{
+    background:#0b5ed7;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#084298;
+}
+
+/* --- WhatsApp button --- */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:25px;
+    text-decoration:none;
+    text-align:center;
+}
+
+/* --- Footer --- */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+<h1>EPKAZ École Privée</h1>
+<p>Éduquer aujourd’hui pour réussir demain</p>
+</header>
+
+<!-- Navigation -->
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#apropos">À propos</a>
+<a href="#philosophie">Philosophie</a>
+<a href="#programme">Programme</a>
+<a href="#inscription">Inscription</a>
+<a href="#actualites">Actualités</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Accueil -->
+<section id="accueil">
+<h2>Accueil</h2>
+<p>Bienvenue sur le site officiel de l’école privée EPKAZ. Notre mission est d’offrir une éducation de qualité dans un environnement respectueux et sérieux.</p>
+
+<!-- Example photos -->
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="Classe école">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b" alt="Élèves apprenant">
+</section>
+
+<!-- À propos -->
+<section id="apropos">
+<h2>À propos</h2>
+<p>EPKAZ est une école privée dédiée à la réussite scolaire des enfants. Nous transmettons des valeurs de respect, discipline et excellence, et préparons les élèves à devenir des citoyens responsables.</p>
+</section>
+
+<!-- Philosophie -->
+<section id="philosophie">
+<h2>Philosophie</h2>
+<p>À l’école <strong>EPKAZ</strong>, nous croyons que chaque enfant possède un potentiel unique. Notre philosophie repose sur :</p>
+<ul>
+<li>🤝 Respect entre élèves, enseignants et parents</li>
+<li>📚 Excellence académique et sérieux dans les études</li>
+<li>🌱 Développement moral et personnel</li>
+<li>⚽ Activités physiques et sportives</li>
+<li>🤲 Solidarité et esprit d’équipe</li>
+</ul>
+<p>Nous souhaitons former des élèves <strong>responsables, disciplinés et prêts à contribuer positivement à la société</strong>.</p>
+</section>
+
+<!-- Programme -->
+<section id="programme">
+<h2>Programme</h2>
+<ul>
+<li>Français</li>
+<li>Mathématiques</li>
+<li>Sciences</li>
+<li>Histoire et Géographie</li>
+<li>Éducation morale</li>
+<li>Éducation Physique et Sport</li>
+</ul>
+</section>
+
+<!-- Inscription -->
+<section id="inscription">
+<h2>Inscription</h2>
+
+<form>
+<input type="text" placeholder="Nom de l'élève" required><br><br>
+<input type="text" placeholder="Prénom" required><br><br>
+<input type="text" placeholder="Téléphone" required><br><br>
+<input type="email" placeholder="Email" required><br><br>
+<textarea placeholder="Message / Informations complémentaires" rows="4"></textarea><br><br>
+<button type="submit">Envoyer</button>
+</form>
+
+</section>
+
+<!-- Actualités -->
+<section id="actualites">
+<h2>Actualités</h2>
+<p>📢 Ouverture des inscriptions.</p>
+<p>🎉 Journée sportive et activités pédagogiques.</p>
+<p>📚 Nouvelle année scolaire 2026.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h2>Contact</h2>
+<p>📍 Vienne, France</p>
+<p>📞 Téléphone: +33 …</p>
+<p>📧 Email: epkaz.ecole@gmail.com</p>
+
+<!-- Google Map -->
+<iframe width="100%" height="300" src="https://maps.google.com/maps?q=Vienne%20France&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<!-- WhatsApp button -->
+<a class="whatsapp" href="https://wa.me/33600000000" target="_blank">💬</a>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 EPKAZ École Privée</p>
+</footer>
+
+</body>
+</html>
